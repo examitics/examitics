@@ -331,6 +331,60 @@ function App() {
   }
 />
 
+
+{/* ==========================================
+    PREMIUM PMA ACADEMIC MOCK TEST 11
+========================================== */}
+
+<Route
+  path="/mock/academic/set11"
+  element={
+    <PremiumRoute>
+      <MockTest exam="pma-lc" category="academic" setId="set11" />
+    </PremiumRoute>
+  }
+/>
+
+{/* ==========================================
+    PREMIUM PMA ACADEMIC MOCK TEST 12
+========================================== */}
+
+<Route
+  path="/mock/academic/set12"
+  element={
+    <PremiumRoute>
+      <MockTest exam="pma-lc" category="academic" setId="set12" />
+    </PremiumRoute>
+  }
+/>
+
+{/* ==========================================
+    PREMIUM PMA ACADEMIC MOCK TEST 13
+========================================== */}
+
+<Route
+  path="/mock/academic/set13"
+  element={
+    <PremiumRoute>
+      <MockTest exam="pma-lc" category="academic" setId="set13" />
+    </PremiumRoute>
+  }
+/>
+
+{/* ==========================================
+    PREMIUM PMA ACADEMIC MOCK TEST 14
+========================================== */}
+
+<Route
+  path="/mock/academic/set14"
+  element={
+    <PremiumRoute>
+      <MockTest exam="pma-lc" category="academic" setId="set14" />
+    </PremiumRoute>
+  }
+/>
+
+
         {/* ==========================================
     PREMIUM PMA VERBAL MOCK TEST 2
 ========================================== */}

@@ -293,6 +293,10 @@ const MockTest = ({
     "set8",
     "set9",
     "set10",
+    "set11",
+    "set12",
+    "set13",
+    "set14",
   ].includes(setId)) ||
 
         // Verbal Set 2, 3, 4 & 5
@@ -692,6 +696,10 @@ const MockTest = ({
     "set8",
     "set9",
     "set10",
+    "set11",
+    "set12",
+    "set13",
+    "set14",
   ].includes(setId)) ||
 
         // PMA Verbal

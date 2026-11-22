@@ -416,6 +416,119 @@ const MockTable = ({ examCode }) => {
   </td>
 </tr>
 
+{/* ==========================================
+    PMA ACADEMIC MOCK TEST 11
+========================================== */}
+
+<tr>
+  <td>
+    <span className="mock-table-btn">Coming Soon</span>
+  </td>
+
+  <td>
+    <span className="mock-table-btn">Coming Soon</span>
+  </td>
+
+  <td>
+    <button
+      type="button"
+      className="mock-table-btn mock-premium-btn"
+      onClick={() => handlePremiumClick("/mock/academic/set11")}
+    >
+      <span>Academic Mock 11</span>
+      <span className="mock-premium-diamond">◆</span>
+      {!isPremium && (
+        <span className="mock-premium-label">PREMIUM</span>
+      )}
+    </button>
+  </td>
+</tr>
+
+{/* ==========================================
+    PMA ACADEMIC MOCK TEST 12
+========================================== */}
+
+<tr>
+  <td>
+    <span className="mock-table-btn">Coming Soon</span>
+  </td>
+
+  <td>
+    <span className="mock-table-btn">Coming Soon</span>
+  </td>
+
+  <td>
+    <button
+      type="button"
+      className="mock-table-btn mock-premium-btn"
+      onClick={() => handlePremiumClick("/mock/academic/set12")}
+    >
+      <span>Academic Mock 12</span>
+      <span className="mock-premium-diamond">◆</span>
+      {!isPremium && (
+        <span className="mock-premium-label">PREMIUM</span>
+      )}
+    </button>
+  </td>
+</tr>
+
+{/* ==========================================
+    PMA ACADEMIC MOCK TEST 13
+========================================== */}
+
+<tr>
+  <td>
+    <span className="mock-table-btn">Coming Soon</span>
+  </td>
+
+  <td>
+    <span className="mock-table-btn">Coming Soon</span>
+  </td>
+
+  <td>
+    <button
+      type="button"
+      className="mock-table-btn mock-premium-btn"
+      onClick={() => handlePremiumClick("/mock/academic/set13")}
+    >
+      <span>Academic Mock 13</span>
+      <span className="mock-premium-diamond">◆</span>
+      {!isPremium && (
+        <span className="mock-premium-label">PREMIUM</span>
+      )}
+    </button>
+  </td>
+</tr>
+
+{/* ==========================================
+    PMA ACADEMIC MOCK TEST 14
+========================================== */}
+
+<tr>
+  <td>
+    <span className="mock-table-btn">Coming Soon</span>
+  </td>
+
+  <td>
+    <span className="mock-table-btn">Coming Soon</span>
+  </td>
+
+  <td>
+    <button
+      type="button"
+      className="mock-table-btn mock-premium-btn"
+      onClick={() => handlePremiumClick("/mock/academic/set14")}
+    >
+      <span>Academic Mock 14</span>
+      <span className="mock-premium-diamond">◆</span>
+      {!isPremium && (
+        <span className="mock-premium-label">PREMIUM</span>
+      )}
+    </button>
+  </td>
+</tr>
+
+
         </tbody>
       </table>
     </div>
