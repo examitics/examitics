@@ -1,0 +1,28 @@
+
+/* Small compatibility adjustments for the cloned OPI interface */
+
+.opi-option-card,
+.tracker-item,
+.palette-btn {
+  font-family: inherit;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.opi-option-card,
+.tracker-item,
+.palette-btn {
+  cursor: pointer;
+}
+
+.tracker-item {
+  padding: 0;
+}
+
+.palette-btn {
+  padding: 0;
+}
+
+.opi-option-card {
+  color: inherit;
+}

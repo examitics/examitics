@@ -105,6 +105,16 @@ import "./styles/globals.css";
 import DefenceDayOfferPopup from "./components/DefenceDayOfferPopup";
 // import AuthTest from "./components/AuthTest";
 
+import ISSBPsychAssessments from "./pages/ISSBPsychAssessments";
+import ISSBPsychBiodata from "./pages/ISSBPsychBiodata";
+import ISSBPsychInstructions from "./pages/ISSBPsychInstructions";
+import ISSBPsychWAT from "./pages/ISSBPsychWAT";
+import ISSBPsychSCT from "./pages/ISSBPsychSCT";
+import ISSBPsychTAT from "./pages/ISSBPsychTAT";
+import ISSBPsychSRT from "./pages/ISSBPsychSRT";
+import ISSBPsychSelfDescription from "./pages/ISSBPsychSelfDescription";
+import ISSBPsychOPI from "./pages/ISSBPsychOPI";
+
 function App() {
   usePageTracking();
 
@@ -210,6 +220,42 @@ function App() {
           <Route path="/profile-test" element={<ProfileTest />} />
           <Route path="/profile" element={<Profile />} />
           {/* <Route
+            path="/profile/issb-psych-tests"
+            element={<ISSBPsychAssessments />}
+          />
+          <Route
+            path="/profile/issb-psych-biodata"
+            element={<ISSBPsychBiodata />}
+          />
+          <Route
+  path="/profile/issb-psych-assessment/:assessmentNumber/instructions"
+  element={<ISSBPsychInstructions />}
+/>
+<Route
+  path="/profile/issb-psych-assessment/:assessmentNumber/wat"
+  element={<ISSBPsychWAT />}
+/>
+<Route
+  path="/profile/issb-psych-assessment/:assessmentNumber/sct"
+  element={<ISSBPsychSCT />}
+/>
+<Route
+  path="/profile/issb-psych-assessment/:assessmentNumber/tat"
+  element={<ISSBPsychTAT />}
+/>
+<Route
+  path="/profile/issb-psych-assessment/:assessmentNumber/srt"
+  element={<ISSBPsychSRT />}
+/>
+<Route
+  path="/profile/issb-psych-assessment/:assessmentNumber/self-description"
+  element={<ISSBPsychSelfDescription />}
+/>
+<Route
+  path="/profile/issb-psych-assessment/:assessmentNumber/opi"
+  element={<ISSBPsychOPI />}
+/> */}
+          {/* <Route
       path="/auth-test"
       element={<AuthTestPage />}
     /> */}
@@ -292,98 +338,96 @@ function App() {
           }
         />
 
-{/* ==========================================
+        {/* ==========================================
     PREMIUM PMA ACADEMIC MOCK TEST 8
 ========================================== */}
 
-<Route
-  path="/mock/academic/set8"
-  element={
-    <PremiumRoute>
-      <MockTest exam="pma-lc" category="academic" setId="set8" />
-    </PremiumRoute>
-  }
-/>
+        <Route
+          path="/mock/academic/set8"
+          element={
+            <PremiumRoute>
+              <MockTest exam="pma-lc" category="academic" setId="set8" />
+            </PremiumRoute>
+          }
+        />
 
-{/* ==========================================
+        {/* ==========================================
     PREMIUM PMA ACADEMIC MOCK TEST 9
 ========================================== */}
 
-<Route
-  path="/mock/academic/set9"
-  element={
-    <PremiumRoute>
-      <MockTest exam="pma-lc" category="academic" setId="set9" />
-    </PremiumRoute>
-  }
-/>
+        <Route
+          path="/mock/academic/set9"
+          element={
+            <PremiumRoute>
+              <MockTest exam="pma-lc" category="academic" setId="set9" />
+            </PremiumRoute>
+          }
+        />
 
-{/* ==========================================
+        {/* ==========================================
     PREMIUM PMA ACADEMIC MOCK TEST 10
 ========================================== */}
 
-<Route
-  path="/mock/academic/set10"
-  element={
-    <PremiumRoute>
-      <MockTest exam="pma-lc" category="academic" setId="set10" />
-    </PremiumRoute>
-  }
-/>
+        <Route
+          path="/mock/academic/set10"
+          element={
+            <PremiumRoute>
+              <MockTest exam="pma-lc" category="academic" setId="set10" />
+            </PremiumRoute>
+          }
+        />
 
-
-{/* ==========================================
+        {/* ==========================================
     PREMIUM PMA ACADEMIC MOCK TEST 11
 ========================================== */}
 
-<Route
-  path="/mock/academic/set11"
-  element={
-    <PremiumRoute>
-      <MockTest exam="pma-lc" category="academic" setId="set11" />
-    </PremiumRoute>
-  }
-/>
+        <Route
+          path="/mock/academic/set11"
+          element={
+            <PremiumRoute>
+              <MockTest exam="pma-lc" category="academic" setId="set11" />
+            </PremiumRoute>
+          }
+        />
 
-{/* ==========================================
+        {/* ==========================================
     PREMIUM PMA ACADEMIC MOCK TEST 12
 ========================================== */}
 
-<Route
-  path="/mock/academic/set12"
-  element={
-    <PremiumRoute>
-      <MockTest exam="pma-lc" category="academic" setId="set12" />
-    </PremiumRoute>
-  }
-/>
+        <Route
+          path="/mock/academic/set12"
+          element={
+            <PremiumRoute>
+              <MockTest exam="pma-lc" category="academic" setId="set12" />
+            </PremiumRoute>
+          }
+        />
 
-{/* ==========================================
+        {/* ==========================================
     PREMIUM PMA ACADEMIC MOCK TEST 13
 ========================================== */}
 
-<Route
-  path="/mock/academic/set13"
-  element={
-    <PremiumRoute>
-      <MockTest exam="pma-lc" category="academic" setId="set13" />
-    </PremiumRoute>
-  }
-/>
+        <Route
+          path="/mock/academic/set13"
+          element={
+            <PremiumRoute>
+              <MockTest exam="pma-lc" category="academic" setId="set13" />
+            </PremiumRoute>
+          }
+        />
 
-{/* ==========================================
+        {/* ==========================================
     PREMIUM PMA ACADEMIC MOCK TEST 14
 ========================================== */}
 
-<Route
-  path="/mock/academic/set14"
-  element={
-    <PremiumRoute>
-      <MockTest exam="pma-lc" category="academic" setId="set14" />
-    </PremiumRoute>
-  }
-/>
-
+        <Route
+          path="/mock/academic/set14"
+          element={
+            <PremiumRoute>
+              <MockTest exam="pma-lc" category="academic" setId="set14" />
+            </PremiumRoute>
+          }
+        />
 
         {/* ==========================================
     PREMIUM PMA VERBAL MOCK TEST 2

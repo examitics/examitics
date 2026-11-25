@@ -1,0 +1,420 @@
+
+.psych-biodata-page {
+  min-height: 100vh;
+  padding: 30px 20px 65px;
+  background: var(--color-bg, #f4f7fb);
+  color: var(--color-text, #0f172a);
+}
+
+.psych-biodata-container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.psych-biodata-page * {
+  box-sizing: border-box;
+}
+
+.psych-biodata-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 23px;
+  padding: 8px 0;
+  background: transparent;
+  color: var(--color-text-muted, #64748b);
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.psych-biodata-header {
+  margin-bottom: 20px;
+}
+
+.psych-biodata-eyebrow {
+  color: var(--color-primary, #2563eb);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 0.13em;
+}
+
+.psych-biodata-header h1 {
+  margin: 9px 0;
+  color: var(--color-text, #0f172a);
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 850;
+  letter-spacing: -0.04em;
+}
+
+.psych-biodata-header p {
+  max-width: 680px;
+  margin: 0;
+  color: var(--color-text-muted, #64748b);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.psych-biodata-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 17px;
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: 12px;
+  background: var(--color-card, #fff);
+  color: var(--color-text-muted, #64748b);
+}
+
+.psych-biodata-notice svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: var(--color-primary, #2563eb);
+}
+
+.psych-biodata-notice p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.psych-biodata-notice strong {
+  color: var(--color-text, #0f172a);
+}
+
+.psych-biodata-layout {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  align-items: start;
+  gap: 22px;
+  margin-top: 23px;
+}
+
+.psych-biodata-sidebar {
+  position: sticky;
+  top: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.psych-biodata-progress-card,
+.psych-biodata-navigation,
+.psych-biodata-form {
+  border: 1px solid var(--color-border, #e2e8f0);
+  border-radius: 14px;
+  background: var(--color-card, #fff);
+}
+
+.psych-biodata-progress-card {
+  padding: 17px;
+}
+
+.psych-biodata-progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.psych-biodata-progress-heading span {
+  color: var(--color-text-muted, #64748b);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.psych-biodata-progress-heading strong {
+  color: var(--color-primary, #2563eb);
+  font-size: 18px;
+  font-weight: 850;
+}
+
+.psych-biodata-progress-track {
+  height: 7px;
+  overflow: hidden;
+  margin: 13px 0 9px;
+  border-radius: 999px;
+  background: var(--color-card-secondary, #e2e8f0);
+}
+
+.psych-biodata-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-primary, #2563eb);
+  transition: width 0.25s ease;
+}
+
+.psych-biodata-progress-card small {
+  color: var(--color-text-muted, #64748b);
+  font-size: 10px;
+}
+
+.psych-biodata-navigation {
+  padding: 17px 12px;
+}
+
+.psych-biodata-navigation > span {
+  display: block;
+  margin: 0 8px 12px;
+  color: var(--color-text-muted, #64748b);
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: 0.12em;
+}
+
+.psych-biodata-navigation button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 9px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--color-text-muted, #64748b);
+  font-size: 10px;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.psych-biodata-navigation button span {
+  color: var(--color-primary, #2563eb);
+  font-size: 10px;
+  font-weight: 850;
+}
+
+.psych-biodata-navigation button.active {
+  background: rgba(37, 99, 235, 0.09);
+  color: var(--color-primary, #2563eb);
+}
+
+.psych-biodata-form {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.psych-biodata-section {
+  padding: 26px;
+  scroll-margin-top: 100px;
+  border-bottom: 1px solid var(--color-border, #e2e8f0);
+}
+
+.psych-biodata-section:last-of-type {
+  border-bottom: 0;
+}
+
+.psych-biodata-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.psych-biodata-section-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 41px;
+  height: 41px;
+  flex: 0 0 41px;
+  border-radius: 11px;
+  background: rgba(37, 99, 235, 0.09);
+  color: var(--color-primary, #2563eb);
+  font-size: 18px;
+}
+
+.psych-biodata-section-heading h2 {
+  margin: 0 0 4px;
+  color: var(--color-text, #0f172a);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.psych-biodata-section-heading p {
+  margin: 0;
+  color: var(--color-text-muted, #64748b);
+  font-size: 10px;
+}
+
+.psych-biodata-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.psych-biodata-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  gap: 8px;
+}
+
+.psych-biodata-field > span {
+  color: var(--color-text, #0f172a);
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.psych-biodata-field > span b {
+  margin-left: 4px;
+  color: #dc2626;
+}
+
+.psych-biodata-field input,
+.psych-biodata-field select,
+.psych-biodata-field textarea {
+  width: 100%;
+  min-height: 43px;
+  padding: 11px 12px;
+  border: 1px solid var(--color-border, #dbe2ea);
+  border-radius: 8px;
+  outline: none;
+  background: var(--color-card, #fff);
+  color: var(--color-text, #0f172a);
+  font: inherit;
+  font-size: 11px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.psych-biodata-field textarea {
+  min-height: 95px;
+  resize: vertical;
+  line-height: 1.65;
+}
+
+.psych-biodata-field input:focus,
+.psych-biodata-field select:focus,
+.psych-biodata-field textarea:focus {
+  border-color: var(--color-primary, #2563eb);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.psych-biodata-field input::placeholder,
+.psych-biodata-field textarea::placeholder {
+  color: var(--color-text-muted, #94a3b8);
+}
+
+.psych-field-full {
+  grid-column: 1 / -1;
+}
+
+.psych-biodata-form-footer {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px 25px;
+  border-top: 1px solid var(--color-border, #e2e8f0);
+  background: var(--color-card, #fff);
+}
+
+.psych-biodata-save-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #16a34a;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.psych-biodata-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.psych-biodata-save,
+.psych-biodata-continue {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.psych-biodata-save {
+  border: 1px solid var(--color-border, #dbe2ea);
+  background: var(--color-card, #fff);
+  color: var(--color-text, #0f172a);
+}
+
+.psych-biodata-continue {
+  border: 1px solid var(--color-primary, #2563eb);
+  background: var(--color-primary, #2563eb);
+  color: #fff;
+}
+
+.psych-biodata-save:hover {
+  background: var(--color-card-secondary, #f1f5f9);
+}
+
+.psych-biodata-continue:hover {
+  filter: brightness(1.08);
+}
+
+@media (max-width: 800px) {
+  .psych-biodata-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .psych-biodata-sidebar {
+    position: static;
+  }
+
+  .psych-biodata-navigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+  }
+
+  .psych-biodata-navigation > span {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 560px) {
+  .psych-biodata-page {
+    padding: 22px 13px 45px;
+  }
+
+  .psych-biodata-section {
+    padding: 19px 15px;
+  }
+
+  .psych-biodata-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .psych-field-full {
+    grid-column: auto;
+  }
+
+  .psych-biodata-form-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 14px;
+  }
+
+  .psych-biodata-actions {
+    width: 100%;
+  }
+
+  .psych-biodata-save,
+  .psych-biodata-continue {
+    flex: 1;
+  }
+
+  .psych-biodata-navigation {
+    grid-template-columns: 1fr;
+  }
+}

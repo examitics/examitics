@@ -1,0 +1,673 @@
+
+.psych-tat-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.psych-tat-main {
+  width: min(1100px, calc(100% - 36px));
+  margin: 0 auto;
+  padding: 42px 0 70px;
+}
+
+.psych-tat-intro,
+.psych-tat-completion {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.psych-tat-back-button,
+.psych-tat-exit-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 0;
+  background: transparent;
+  color: #526078;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.psych-tat-back-button {
+  margin-bottom: 22px;
+}
+
+.psych-tat-back-button:hover,
+.psych-tat-exit-button:hover {
+  color: #155eef;
+}
+
+.psych-tat-intro-card,
+.psych-tat-story-card,
+.psych-tat-completion {
+  background: #fff;
+  border: 1px solid #e5eaf2;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(24, 39, 75, 0.06);
+}
+
+.psych-tat-intro-card {
+  padding: 38px;
+}
+
+.psych-tat-intro-icon,
+.psych-tat-completion-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 22px;
+  border-radius: 16px;
+  background: #eaf1ff;
+  color: #245bd6;
+  font-size: 27px;
+}
+
+.psych-tat-eyebrow {
+  display: block;
+  margin-bottom: 10px;
+  color: #5270a6;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.psych-tat-intro-card h1,
+.psych-tat-test-header h1,
+.psych-tat-completion h1 {
+  margin: 0;
+  color: #172033;
+  font-size: clamp(25px, 4vw, 34px);
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.psych-tat-intro-description {
+  max-width: 680px;
+  margin: 14px 0 28px;
+  color: #68758b;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.psych-tat-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 30px;
+}
+
+.psych-tat-overview-grid > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  min-height: 135px;
+  padding: 17px;
+  border: 1px solid #e7ecf4;
+  border-radius: 13px;
+  background: #fbfcfe;
+}
+
+.psych-tat-overview-grid svg {
+  color: #2861d8;
+  font-size: 21px;
+}
+
+.psych-tat-overview-grid strong {
+  color: #25324a;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.psych-tat-overview-grid span {
+  color: #78849a;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.psych-tat-instructions {
+  padding-top: 23px;
+  border-top: 1px solid #edf0f5;
+}
+
+.psych-tat-instructions h2 {
+  margin: 0 0 13px;
+  font-size: 18px;
+}
+
+.psych-tat-instructions ul {
+  display: grid;
+  gap: 11px;
+  margin: 0;
+  padding-left: 21px;
+  color: #657188;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.psych-tat-warning,
+.psych-tat-completion-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin: 24px 0;
+  padding: 15px 16px;
+  border: 1px solid #f0dfb7;
+  border-radius: 12px;
+  background: #fffaf0;
+  color: #795d22;
+}
+
+.psych-tat-warning svg,
+.psych-tat-completion-notice svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+}
+
+.psych-tat-warning p,
+.psych-tat-completion-notice p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.psych-tat-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 10px;
+  background: #205bd5;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.psych-tat-primary-button:hover {
+  transform: translateY(-1px);
+  background: #174bb7;
+}
+
+.psych-tat-test-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.psych-tat-test-header p {
+  margin: 9px 0 0;
+  color: #77839a;
+  font-size: 14px;
+}
+
+.psych-tat-timer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 155px;
+  padding: 13px 17px;
+  border: 1px solid #dce6fa;
+  border-radius: 13px;
+  background: #edf3ff;
+  color: #245bd6;
+}
+
+.psych-tat-timer > svg {
+  font-size: 23px;
+}
+
+.psych-tat-timer div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.psych-tat-timer span {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.psych-tat-timer strong {
+  font-size: 23px;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.psych-tat-timer-warning {
+  border-color: #f2c7c7;
+  background: #fff0f0;
+  color: #c03939;
+}
+
+.psych-tat-progress {
+  margin-bottom: 22px;
+}
+
+.psych-tat-progress-label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 9px;
+  color: #6f7b91;
+  font-size: 12px;
+}
+
+.psych-tat-progress-label strong {
+  color: #34435d;
+}
+
+.psych-tat-progress-track {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #e7ebf2;
+}
+
+.psych-tat-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: #2861d8;
+  transition: width 0.25s ease;
+}
+
+.psych-tat-story-card {
+  padding: 28px;
+}
+
+.psych-tat-story-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.psych-tat-story-number {
+  display: block;
+  margin-bottom: 7px;
+  color: #5270a6;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.psych-tat-story-heading h2 {
+  margin: 0;
+  color: #1c2940;
+  font-size: 22px;
+}
+
+.psych-tat-story-type {
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: #eef3fc;
+  color: #45618f;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.psych-tat-story-instruction {
+  margin: 0 0 20px;
+  color: #6e7a90;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.psych-tat-picture-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 320px;
+  padding: 30px;
+  border: 2px dashed #cbd6e7;
+  border-radius: 15px;
+  background: #f8fafd;
+  text-align: center;
+}
+
+.psych-tat-picture-placeholder svg {
+  color: #7891ba;
+  font-size: 43px;
+}
+
+.psych-tat-picture-placeholder strong {
+  color: #34435d;
+  font-size: 16px;
+}
+
+.psych-tat-picture-placeholder span {
+  max-width: 330px;
+  color: #8591a5;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.psych-tat-opening-sentence {
+  padding: 25px;
+  border-left: 4px solid #2861d8;
+  border-radius: 0 12px 12px 0;
+  background: #f3f6fc;
+}
+
+.psych-tat-opening-sentence span {
+  display: block;
+  margin-bottom: 12px;
+  color: #6c7d9c;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.psych-tat-opening-sentence p {
+  margin: 0;
+  color: #253550;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.psych-tat-phase-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 22px;
+  padding: 17px;
+  border: 1px solid #e4eaf3;
+  border-radius: 12px;
+  background: #fafbfd;
+  color: #6e7d95;
+}
+
+.psych-tat-phase-message > svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: #5270a6;
+  font-size: 19px;
+}
+
+.psych-tat-phase-message strong {
+  color: #34435d;
+  font-size: 13px;
+}
+
+.psych-tat-phase-message p {
+  margin: 5px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.psych-tat-writing-area {
+  margin-top: 24px;
+}
+
+.psych-tat-writing-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.psych-tat-writing-heading label {
+  color: #263650;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.psych-tat-writing-heading span {
+  color: #8792a5;
+  font-size: 11px;
+}
+
+.psych-tat-writing-area textarea {
+  display: block;
+  width: 100%;
+  min-height: 230px;
+  padding: 16px;
+  resize: vertical;
+  border: 1px solid #dce3ee;
+  border-radius: 11px;
+  outline: none;
+  background: #fff;
+  color: #263650;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.7;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.psych-tat-writing-area textarea:focus {
+  border-color: #4778dc;
+  box-shadow: 0 0 0 3px rgba(40, 97, 216, 0.1);
+}
+
+.psych-tat-writing-area textarea::placeholder {
+  color: #a0a9b8;
+}
+
+.psych-tat-writing-note {
+  margin: 9px 0 17px;
+  color: #8a95a7;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.psych-tat-submit-button {
+  min-width: 210px;
+}
+
+.psych-tat-bottom-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 17px 0;
+  color: #8490a4;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.psych-tat-bottom-note svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.psych-tat-exit-button {
+  margin-top: 8px;
+  color: #9a6262;
+}
+
+.psych-tat-completion {
+  padding: 42px;
+  text-align: center;
+}
+
+.psych-tat-completion-icon {
+  margin: 0 auto 20px;
+  background: #e9f8ef;
+  color: #21844c;
+  font-size: 31px;
+}
+
+.psych-tat-completion > p {
+  max-width: 530px;
+  margin: 14px auto 25px;
+  color: #758198;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.psych-tat-completion-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.psych-tat-completion-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 19px 12px;
+  border: 1px solid #e6ebf3;
+  border-radius: 12px;
+  background: #fafbfd;
+}
+
+.psych-tat-completion-stats strong {
+  color: #245bd6;
+  font-size: 25px;
+}
+
+.psych-tat-completion-stats span {
+  color: #7a879c;
+  font-size: 11px;
+}
+
+.psych-tat-completion-notice {
+  text-align: left;
+}
+
+.psych-tat-modal-backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 25, 43, 0.55);
+}
+
+.psych-tat-confirm-modal {
+  width: min(100%, 440px);
+  padding: 27px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.psych-tat-confirm-modal h2 {
+  margin: 0 0 10px;
+  color: #1e2b42;
+  font-size: 21px;
+}
+
+.psych-tat-confirm-modal p {
+  margin: 0;
+  color: #6e7a90;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.psych-tat-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.psych-tat-secondary-button,
+.psych-tat-danger-button {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid #dce3ee;
+  border-radius: 9px;
+  background: #fff;
+  color: #4b5870;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.psych-tat-danger-button {
+  border-color: #c53d3d;
+  background: #c53d3d;
+  color: #fff;
+}
+
+@media (max-width: 700px) {
+  .psych-tat-main {
+    width: min(100% - 24px, 1100px);
+    padding-top: 25px;
+  }
+
+  .psych-tat-intro-card,
+  .psych-tat-story-card,
+  .psych-tat-completion {
+    padding: 22px;
+    border-radius: 15px;
+  }
+
+  .psych-tat-overview-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .psych-tat-overview-grid > div {
+    min-height: auto;
+  }
+
+  .psych-tat-test-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .psych-tat-timer {
+    width: 100%;
+  }
+
+  .psych-tat-story-heading {
+    flex-direction: column;
+  }
+
+  .psych-tat-picture-placeholder {
+    min-height: 230px;
+  }
+
+  .psych-tat-opening-sentence {
+    padding: 19px;
+  }
+
+  .psych-tat-opening-sentence p {
+    font-size: 16px;
+  }
+
+  .psych-tat-writing-area textarea {
+    min-height: 190px;
+  }
+
+  .psych-tat-completion-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .psych-tat-completion-stats div {
+    padding: 14px;
+  }
+
+  .psych-tat-primary-button {
+    width: 100%;
+  }
+
+  .psych-tat-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .psych-tat-secondary-button,
+  .psych-tat-danger-button {
+    width: 100%;
+  }
+}

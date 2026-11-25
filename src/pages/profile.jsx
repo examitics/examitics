@@ -521,6 +521,29 @@ function Profile() {
           </button>
         </section>
 
+        {/* ISSB Psychological Assessments shortcut */}
+{/* <section className="profile-content-card">
+  <div className="profile-section-heading">
+    <div>
+      <span className="profile-eyebrow">ISSB PREPARATION</span>
+      <h2>ISSB Psychological Assessments</h2>
+      <p>
+        Access your three structured psychological assessment sets,
+        complete digital tests and review your assessment reports.
+      </p>
+    </div>
+
+    <button
+      type="button"
+      className="profile-membership-btn"
+      onClick={() => navigate("/profile/issb-psych-tests")}
+    >
+      View Assessments
+      <FiTrendingUp />
+    </button>
+  </div>
+</section> */}
+
         {/* Quick statistics */}
         <section className="profile-stats-section">
           <div className="profile-section-heading">

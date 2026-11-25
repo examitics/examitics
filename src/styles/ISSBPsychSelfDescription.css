@@ -1,0 +1,650 @@
+.psych-self-description-page {
+  min-height: 75vh;
+  padding: 36px 20px 64px;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.psych-sd-container {
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.psych-sd-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 0;
+  border: none;
+  background: transparent;
+  color: #526078;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.psych-sd-back-button:hover {
+  color: #174ea6;
+}
+
+.psych-sd-header {
+  margin: 28px 0 30px;
+}
+
+.psych-sd-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #2563a8;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.psych-sd-header h1 {
+  margin: 12px 0 8px;
+  color: #172033;
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.psych-sd-header > p {
+  margin: 0;
+  color: #69758a;
+  font-size: 15px;
+}
+
+.psych-sd-intro-card,
+.psych-sd-completion-card {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 38px;
+  border: 1px solid #e4e9f1;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 8px 30px rgba(25, 42, 70, 0.05);
+  text-align: center;
+}
+
+.psych-sd-intro-icon,
+.psych-sd-completion-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 18px;
+  border-radius: 18px;
+  background: #eaf2ff;
+  color: #2563a8;
+  font-size: 28px;
+}
+
+.psych-sd-completion-icon {
+  border-radius: 50%;
+  background: #e8f7ef;
+  color: #16834b;
+}
+
+.psych-sd-intro-card h2,
+.psych-sd-completion-card h2 {
+  margin: 0 0 12px;
+  color: #172033;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.psych-sd-intro-card > p,
+.psych-sd-completion-card > p {
+  max-width: 590px;
+  margin: 0 auto;
+  color: #69758a;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.psych-sd-instructions-list {
+  display: grid;
+  gap: 14px;
+  margin: 28px 0;
+  text-align: left;
+}
+
+.psych-sd-instructions-list > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: #44516a;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.psych-sd-instructions-list svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #16834b;
+}
+
+.psych-sd-duration {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #f2f6fc;
+  color: #526078;
+  font-size: 14px;
+}
+
+.psych-sd-duration strong {
+  color: #174ea6;
+  font-size: 16px;
+}
+
+.psych-sd-primary-button,
+.psych-sd-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.psych-sd-primary-button {
+  background: #174ea6;
+  color: #ffffff;
+}
+
+.psych-sd-primary-button:hover {
+  background: #123e85;
+  transform: translateY(-1px);
+}
+
+.psych-sd-secondary-button {
+  border: 1px solid #dce3ed;
+  background: #ffffff;
+  color: #44516a;
+}
+
+.psych-sd-secondary-button:hover {
+  background: #f2f5f9;
+}
+
+.psych-sd-intro-card > .psych-sd-primary-button,
+.psych-sd-completion-card > .psych-sd-primary-button {
+  width: 100%;
+}
+
+.psych-sd-timer-card {
+  position: sticky;
+  z-index: 5;
+  top: 12px;
+  margin-bottom: 28px;
+  padding: 20px 24px;
+  border: 1px solid #dce7f7;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 5px 20px rgba(25, 42, 70, 0.07);
+  text-align: center;
+}
+
+.psych-sd-timer-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #526078;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.psych-sd-timer-value {
+  display: block;
+  margin: 6px 0;
+  color: #174ea6;
+  font-size: 38px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 2px;
+}
+
+.psych-sd-timer-card > p {
+  margin: 0 0 14px;
+  color: #778398;
+  font-size: 12px;
+}
+
+.psych-sd-timer-warning {
+  border-color: #f0c8c8;
+  background: #fffafa;
+}
+
+.psych-sd-timer-warning .psych-sd-timer-value,
+.psych-sd-timer-warning .psych-sd-timer-label {
+  color: #c03939;
+}
+
+.psych-sd-progress-track {
+  width: 100%;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e9eef5;
+}
+
+.psych-sd-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: #2875c7;
+  transition: width 0.9s linear;
+}
+
+.psych-sd-timer-warning .psych-sd-progress-fill {
+  background: #d64c4c;
+}
+
+.psych-sd-writing-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 30px 0 18px;
+}
+
+.psych-sd-writing-heading h2 {
+  margin: 0 0 5px;
+  color: #172033;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.psych-sd-writing-heading p {
+  margin: 0;
+  color: #778398;
+  font-size: 13px;
+}
+
+.psych-sd-answer-count {
+  padding: 7px 11px;
+  border-radius: 20px;
+  background: #eaf2ff;
+  color: #174ea6;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.psych-sd-sections {
+  display: grid;
+  gap: 22px;
+}
+
+.psych-sd-section-card {
+  padding: 25px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 5px 18px rgba(25, 42, 70, 0.035);
+}
+
+.psych-sd-section-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.psych-sd-section-number {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  background: #eaf2ff;
+  color: #174ea6;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.psych-sd-section-top h3 {
+  margin: 0 0 4px;
+  color: #172033;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.psych-sd-section-top p {
+  margin: 0;
+  color: #778398;
+  font-size: 12px;
+}
+
+.psych-sd-prompt {
+  margin-bottom: 18px;
+  padding: 17px;
+  border-left: 4px solid #2875c7;
+  border-radius: 8px;
+  background: #f3f7fd;
+}
+
+.psych-sd-prompt strong {
+  display: block;
+  margin-bottom: 7px;
+  color: #174ea6;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.psych-sd-prompt p {
+  margin: 0;
+  color: #44516a;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.psych-sd-textarea-label {
+  display: block;
+  margin-bottom: 9px;
+  color: #344158;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.psych-sd-textarea {
+  display: block;
+  width: 100%;
+  min-height: 190px;
+  padding: 15px;
+  resize: vertical;
+  border: 1px solid #dce3ed;
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff;
+  color: #253149;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.7;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.psych-sd-textarea:focus {
+  border-color: #2875c7;
+  box-shadow: 0 0 0 3px rgba(40, 117, 199, 0.12);
+}
+
+.psych-sd-textarea::placeholder {
+  color: #a0aabc;
+}
+
+.psych-sd-character-count {
+  margin-top: 7px;
+  color: #8994a6;
+  font-size: 11px;
+  text-align: right;
+}
+
+.psych-sd-submit-area {
+  display: grid;
+  gap: 15px;
+  justify-items: end;
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.psych-sd-submit-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  width: 100%;
+  color: #69758a;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.psych-sd-submit-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #2875c7;
+}
+
+.psych-sd-completion-card {
+  margin-top: 20px;
+}
+
+.psych-sd-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.psych-sd-summary-grid > div {
+  display: grid;
+  gap: 7px;
+  padding: 17px 10px;
+  border-radius: 12px;
+  background: #f3f7fd;
+}
+
+.psych-sd-summary-grid span {
+  color: #778398;
+  font-size: 11px;
+}
+
+.psych-sd-summary-grid strong {
+  color: #174ea6;
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+.psych-sd-preview-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 22px;
+  padding: 13px;
+  border: 1px solid #f1dfb9;
+  border-radius: 10px;
+  background: #fff9ec;
+  color: #80632b;
+  font-size: 12px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.psych-sd-preview-notice svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.psych-sd-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 760px;
+  margin: 28px auto 0;
+  color: #8490a2;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.psych-sd-disclaimer svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.psych-sd-disclaimer p {
+  margin: 0;
+}
+
+.psych-sd-modal-overlay {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(12, 22, 40, 0.58);
+}
+
+.psych-sd-confirm-modal {
+  width: 100%;
+  max-width: 450px;
+  padding: 28px;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.psych-sd-modal-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #eaf2ff;
+  color: #174ea6;
+  font-size: 22px;
+}
+
+.psych-sd-confirm-modal h2 {
+  margin: 0 0 10px;
+  color: #172033;
+  font-size: 21px;
+}
+
+.psych-sd-confirm-modal > p {
+  margin: 0;
+  color: #69758a;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.psych-sd-modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.psych-sd-modal-actions button {
+  flex: 1;
+}
+
+.psych-sd-error {
+  max-width: 550px;
+  margin: 70px auto;
+  padding: 35px;
+  border-radius: 14px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.psych-sd-error h2 {
+  margin-top: 0;
+}
+
+.psych-sd-error p {
+  color: #69758a;
+}
+
+.psych-sd-error button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #174ea6;
+  color: #ffffff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .psych-self-description-page {
+    padding: 22px 13px 45px;
+  }
+
+  .psych-sd-header {
+    margin: 20px 0 23px;
+  }
+
+  .psych-sd-intro-card,
+  .psych-sd-completion-card {
+    padding: 25px 18px;
+  }
+
+  .psych-sd-timer-card {
+    top: 5px;
+    padding: 16px;
+  }
+
+  .psych-sd-timer-value {
+    font-size: 32px;
+  }
+
+  .psych-sd-writing-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .psych-sd-section-card {
+    padding: 18px 14px;
+  }
+
+  .psych-sd-section-top {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .psych-sd-section-top h3 {
+    font-size: 16px;
+  }
+
+  .psych-sd-textarea {
+    min-height: 160px;
+  }
+
+  .psych-sd-summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .psych-sd-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .psych-sd-modal-actions button {
+    width: 100%;
+  }
+
+  .psych-sd-duration {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .psych-sd-submit-area {
+    justify-items: stretch;
+  }
+
+  .psych-sd-submit-area .psych-sd-primary-button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,674 @@
+
+.psych-sct-page {
+  min-height: 70vh;
+  padding: 32px 20px 70px;
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.psych-sct-container {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.psych-sct-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 24px;
+}
+
+.psych-sct-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 0;
+  border: 0;
+  background: transparent;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.psych-sct-back:hover {
+  color: #2459a6;
+}
+
+.psych-sct-assessment-label {
+  padding: 8px 12px;
+  border: 1px solid #dbeafe;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #2459a6;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.psych-sct-intro,
+.psych-sct-test-card,
+.psych-sct-gate-card,
+.psych-sct-completion-card {
+  padding: 34px;
+  border: 1px solid #e7ebf2;
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.045);
+}
+
+.psych-sct-intro,
+.psych-sct-gate-card,
+.psych-sct-completion-card {
+  max-width: 780px;
+  margin: 25px auto;
+  text-align: center;
+}
+
+.psych-sct-intro-icon,
+.psych-sct-success-icon {
+  display: flex;
+  width: 62px;
+  height: 62px;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  border-radius: 18px;
+  background: #eaf2ff;
+  color: #2459a6;
+  font-size: 27px;
+}
+
+.psych-sct-success-icon {
+  background: #ecfdf5;
+  color: #15803d;
+}
+
+.psych-sct-eyebrow {
+  display: block;
+  margin-bottom: 9px;
+  color: #2563a9;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.psych-sct-intro h1,
+.psych-sct-test-header h1,
+.psych-sct-gate-card h1,
+.psych-sct-completion-card h1 {
+  margin: 0;
+  color: #172033;
+  font-size: clamp(25px, 4vw, 33px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.psych-sct-intro > p,
+.psych-sct-gate-card > p,
+.psych-sct-completion-card > p {
+  max-width: 620px;
+  margin: 13px auto 0;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.psych-sct-language-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin: 27px 0;
+  text-align: left;
+}
+
+.psych-sct-language-cards article {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 21px;
+  border: 1px solid #e3eaf4;
+  border-radius: 13px;
+  background: #f8fafc;
+}
+
+.psych-sct-language-tag {
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.psych-sct-language-cards h2 {
+  margin: 0;
+  color: #1e3a8a;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.psych-sct-language-cards strong {
+  color: #334155;
+  font-size: 13px;
+}
+
+.psych-sct-language-cards article > span:last-child {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.psych-sct-instructions {
+  padding: 22px;
+  border: 1px solid #e8edf5;
+  border-radius: 13px;
+  background: #fff;
+  text-align: left;
+}
+
+.psych-sct-instructions h3 {
+  margin: 0 0 12px;
+  color: #243047;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.psych-sct-instructions ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.psych-sct-preview-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 19px;
+  padding: 15px;
+  border: 1px solid #dbeafe;
+  border-radius: 11px;
+  background: #eff6ff;
+  text-align: left;
+}
+
+.psych-sct-preview-warning > svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: #2563eb;
+  font-size: 17px;
+}
+
+.psych-sct-preview-warning p {
+  margin: 0;
+  color: #365477;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.psych-sct-primary-button,
+.psych-sct-secondary-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.psych-sct-primary-button {
+  background: #2459a6;
+  color: #fff;
+}
+
+.psych-sct-primary-button:hover {
+  transform: translateY(-1px);
+  background: #194783;
+}
+
+.psych-sct-secondary-button {
+  border-color: #dbe2ec;
+  background: #fff;
+  color: #475569;
+}
+
+.psych-sct-secondary-button:hover {
+  background: #f8fafc;
+}
+
+.psych-sct-full-button {
+  width: 100%;
+  margin-top: 22px;
+}
+
+.psych-sct-test-card {
+  margin: 0 auto;
+}
+
+.psych-sct-test-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.psych-sct-test-header .psych-sct-eyebrow {
+  margin-bottom: 7px;
+}
+
+.psych-sct-test-header h1 {
+  font-size: clamp(20px, 3vw, 25px);
+}
+
+.psych-sct-test-header > div:first-child > p {
+  margin: 7px 0 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.psych-sct-timer {
+  display: inline-flex;
+  min-width: 112px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 14px;
+  border: 1px solid #dbeafe;
+  border-radius: 11px;
+  background: #eff6ff;
+  color: #1e40af;
+  font-size: 18px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.psych-sct-timer.is-warning {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.psych-sct-progress-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 22px 0 9px;
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.psych-sct-progress-track {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e9eef5;
+}
+
+.psych-sct-progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: #3475c5;
+  transition: width 0.2s ease;
+}
+
+.psych-sct-timer-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 18px 0 22px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: #f8fafc;
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.psych-sct-timer-note svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #64748b;
+}
+
+.psych-sct-sentence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.psych-sct-sentence-item {
+  padding: 15px;
+  border: 1px solid #e7ebf2;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.psych-sct-sentence-item:focus-within {
+  border-color: #9bbce5;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.06);
+}
+
+.psych-sct-sentence-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-bottom: 10px;
+  color: #26354b;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.psych-sct-sentence-number {
+  flex: 0 0 auto;
+  color: #2459a6;
+  font-weight: 800;
+}
+
+.psych-sct-sentence-item textarea {
+  display: block;
+  width: 100%;
+  min-height: 66px;
+  resize: vertical;
+  padding: 11px 13px;
+  border: 1px solid #dbe2ec;
+  border-radius: 8px;
+  outline: none;
+  background: #fbfdff;
+  color: #172033;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.7;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.psych-sct-sentence-item textarea:focus {
+  border-color: #6094d1;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+  background: #fff;
+}
+
+.psych-sct-sentence-item textarea::placeholder {
+  color: #a0acbc;
+  font-size: 12px;
+}
+
+.psych-sct-sentence-list.is-urdu .psych-sct-sentence-label {
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.psych-sct-sentence-list.is-urdu .psych-sct-sentence-item textarea {
+  font-family: inherit;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.psych-sct-sentence-list.is-urdu .psych-sct-sentence-item textarea::placeholder {
+  text-align: right;
+}
+
+.psych-sct-section-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-top: 25px;
+  padding-top: 19px;
+  border-top: 1px solid #edf0f5;
+}
+
+.psych-sct-save-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  max-width: 510px;
+  color: #64748b;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.psych-sct-save-note svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.psych-sct-summary-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: fit-content;
+  margin: 25px auto;
+  padding: 19px 35px;
+  border: 1px solid #e8edf5;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.psych-sct-summary-stat strong {
+  color: #1e3a8a;
+  font-size: 26px;
+  font-weight: 850;
+}
+
+.psych-sct-summary-stat span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.psych-sct-next-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 22px;
+  padding: 19px;
+  border: 1px solid #e3eaf4;
+  border-radius: 12px;
+  background: #f8fafc;
+  text-align: left;
+}
+
+.psych-sct-next-section > div > span {
+  color: #64748b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.psych-sct-next-section h2 {
+  margin: 6px 0;
+  color: #243047;
+  font-size: 16px;
+}
+
+.psych-sct-next-section p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.psych-sct-next-section > svg {
+  color: #64748b;
+  font-size: 21px;
+}
+
+.psych-sct-final-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 28px 0;
+}
+
+.psych-sct-final-summary article {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 17px 10px;
+  border: 1px solid #e8edf5;
+  border-radius: 12px;
+  background: #f8fafc;
+}
+
+.psych-sct-final-summary article > span {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.psych-sct-final-summary strong {
+  color: #1e3a8a;
+  font-size: 22px;
+  font-weight: 850;
+}
+
+.psych-sct-final-summary small {
+  color: #64748b;
+  font-size: 10px;
+}
+
+.psych-sct-modal-backdrop {
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(15, 23, 42, 0.55);
+}
+
+.psych-sct-confirm-modal {
+  width: 100%;
+  max-width: 460px;
+  padding: 27px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.psych-sct-confirm-modal h2 {
+  margin: 0 0 10px;
+  color: #172033;
+  font-size: 20px;
+}
+
+.psych-sct-confirm-modal > p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.psych-sct-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.psych-sct-error {
+  max-width: 550px;
+  margin: 70px auto;
+  padding: 35px;
+  border: 1px solid #e7ebf2;
+  border-radius: 18px;
+  background: #fff;
+  text-align: center;
+}
+
+.psych-sct-error > svg {
+  color: #64748b;
+  font-size: 30px;
+}
+
+.psych-sct-error h2 {
+  margin: 14px 0 8px;
+}
+
+.psych-sct-error p {
+  color: #64748b;
+}
+
+.psych-sct-error button {
+  margin-top: 12px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 9px;
+  background: #2459a6;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .psych-sct-page {
+    padding: 22px 13px 45px;
+  }
+
+  .psych-sct-intro,
+  .psych-sct-test-card,
+  .psych-sct-gate-card,
+  .psych-sct-completion-card {
+    padding: 23px 16px;
+  }
+
+  .psych-sct-language-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .psych-sct-test-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .psych-sct-timer {
+    min-width: 100px;
+  }
+
+  .psych-sct-section-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .psych-sct-section-footer > button {
+    width: 100%;
+  }
+
+  .psych-sct-final-summary {
+    gap: 7px;
+  }
+
+  .psych-sct-final-summary article {
+    padding: 13px 5px;
+  }
+
+  .psych-sct-final-summary strong {
+    font-size: 18px;
+  }
+
+  .psych-sct-final-summary small {
+    font-size: 9px;
+  }
+
+  .psych-sct-modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .psych-sct-modal-actions button {
+    width: 100%;
+  }
+}
