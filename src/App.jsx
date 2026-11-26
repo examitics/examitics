@@ -219,7 +219,7 @@ function App() {
         <Route element={<ProtectedRoute />}>
           <Route path="/profile-test" element={<ProfileTest />} />
           <Route path="/profile" element={<Profile />} />
-          {/* <Route
+          <Route
             path="/profile/issb-psych-tests"
             element={<ISSBPsychAssessments />}
           />
@@ -254,7 +254,7 @@ function App() {
 <Route
   path="/profile/issb-psych-assessment/:assessmentNumber/opi"
   element={<ISSBPsychOPI />}
-/> */}
+/>
           {/* <Route
       path="/auth-test"
       element={<AuthTestPage />}
