@@ -266,6 +266,10 @@ const Navbar = () => {
                   PMA LC Initial Guide
                 </Link>
 
+                <Link to="/pma-long-course-160" onClick={handleNavigation}>
+                  PMA 160 LC Guide
+                </Link>
+
                 <Link
                   to="/paf-initial-test-procedure"
                   onClick={handleNavigation}
@@ -330,25 +334,24 @@ const Navbar = () => {
             </Link>
 
             <Link to="/notes" onClick={handleNavigation}>
-              Notes Hub 
+              Notes Hub
             </Link>
 
             <Link
-  to="/more"
-  className="exa-more-tools-link"
-  onClick={handleNavigation}
->
-  More Tools
-  <span className="exa-new-badge">NEW</span>
-</Link>
-<Link
-  to="/premium/plans"
-  className="exa-premium-link"
-  onClick={handleNavigation}
->
-  Pricing
-
-</Link>
+              to="/more"
+              className="exa-more-tools-link"
+              onClick={handleNavigation}
+            >
+              More Tools
+              <span className="exa-new-badge">NEW</span>
+            </Link>
+            <Link
+              to="/premium/plans"
+              className="exa-premium-link"
+              onClick={handleNavigation}
+            >
+              Pricing
+            </Link>
           </nav>
 
           {/* =================================================
@@ -380,7 +383,7 @@ const Navbar = () => {
               <span className="notification-dot"></span>
             </button> */}
             {/* NOTIFICATIONS */}
-<NotificationBell />
+            <NotificationBell />
 
             {/* =================================================
                 DARK / LIGHT MODE

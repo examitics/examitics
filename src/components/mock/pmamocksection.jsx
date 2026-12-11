@@ -1,6 +1,7 @@
 
 import React, { useState } from "react";
-import { FiBookOpen, FiX, FiCheckCircle } from "react-icons/fi";
+import { Link } from "react-router-dom";
+import { FiBookOpen, FiX, FiCheckCircle, FiArrowRight } from "react-icons/fi";
 
 import MockTable from "./pmamocktable";
 import "../../styles/mock.css";
@@ -49,12 +50,49 @@ const PMAMockSEO = () => {
 
   return (
     <div className="mock-seo-content">
+      {/* <div className="mock-seo-block">
+  <h3>Preparing for PMA Long Course 160?</h3>
+
+  <p>
+    Explore our dedicated PMA Long Course 160 guide to learn
+    about eligibility criteria, educational requirements,
+    registration updates, initial test preparation and ISSB.
+  </p>
+
+  <Link
+    to="/pma-long-course-160"
+    className="exa-btn exa-btn-primary"
+  >
+    Explore PMA 160 Complete Guide
+    <FiBookOpen />
+  </Link>
+</div> */}
       <div className="mock-seo-intro">
+        
         <span className="mock-seo-label">PMA LONG COURSE PREPARATION</span>
 
         <h2>
           PMA Long Course Initial Test Preparation – Online Mock Tests
         </h2>
+
+        <section className="pma160-procedure-link">
+  <div>
+    <span>PMA LONG COURSE 160</span>
+
+    <h2>Preparing for the Upcoming PMA 160?</h2>
+
+    <p>
+      Read our dedicated PMA 160 guide for eligibility
+      information, educational requirements, registration
+      updates and preparation resources.
+    </p>
+
+    <Link to="/pma-long-course-160">
+      Explore PMA 160 Complete Guide
+      <FiArrowRight />
+    </Link>
+  </div>
+</section>
 
         <p>
           Preparing for the Pakistan Military Academy (PMA) Long Course

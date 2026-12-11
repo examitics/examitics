@@ -22,6 +22,7 @@ import OPIResult from "./pages/opiresult";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsConditions from "./pages/TermsConditions";
 import PmaInitialTestProcedure from "./pages/PmaInitialTestProcedure";
+import PMA160Guide from "./pages/PMA160Guide";
 import PafInitialTestProcedure from "./pages/PafInitialTestProcedure";
 import ISSBGuide from "./pages/IssbGuide";
 import QuickMath from "./pages/QuickMath/QuickMath";
@@ -928,6 +929,11 @@ PREMIUM PMA VERBAL MOCK TEST 4
           path="/pma-lc-initial-procedure"
           element={<PmaInitialTestProcedure />}
         />
+        {/* PMA LONG COURSE 160 RESOURCE HUB */}
+<Route
+  path="/pma-long-course-160"
+  element={<PMA160Guide />}
+/>
 
         {/* PAF Initial Test Procedure.jsx */}
         <Route

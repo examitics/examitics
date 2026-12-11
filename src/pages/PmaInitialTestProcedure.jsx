@@ -1,9 +1,9 @@
 import { useState } from "react";
-
+import { Link } from "react-router-dom";
 import "../styles/PmaInitialTestProcedure.css";
 import Navbar from "../components/layout/navbar";
 import Footer from "../components/layout/footer";
-
+import { FiArrowRight } from "react-icons/fi";
 import { Helmet } from "react-helmet-async";
 
 // import AdsterraNativeBanner from "../components/AdsterraNativeBanner";
@@ -153,6 +153,25 @@ const PmaInitialTestProcedure = () => {
             </div>
           </div>
         </section>
+
+        <section className="pma160-procedure-link">
+  <div>
+    <span>PMA LONG COURSE 160</span>
+
+    <h2>Preparing for the Upcoming PMA 160?</h2>
+
+    <p>
+      Read our dedicated PMA 160 guide for eligibility
+      information, educational requirements, registration
+      updates and preparation resources.
+    </p>
+
+    <Link to="/pma-long-course-160">
+      Explore PMA 160 Complete Guide
+      <FiArrowRight />
+    </Link>
+  </div>
+</section>
 
         {/* <div className="desktop-ad">
           <h6 style={{ display: "grid", placeItems: "center" }}>
