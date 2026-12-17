@@ -25,7 +25,7 @@ const Home = () => {
         ========================= */}
 
         <title>
-          EXAMITICS | PMA, AFNS, PAF, Navy & ISSB Preparation in Pakistan
+          EXAMITICS | PMA, AFNS, PAF, Navy & ISSB Preparation Platform
         </title>
 
         <meta
