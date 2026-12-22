@@ -369,7 +369,7 @@ const questionsmat = [
       "At which spot will it take longer to cook potatoes by boiling? (If equal, mark C)",
     image: "/images/mat-images/q47.png",
     options: ["Spot A", "Spot B", "Equal"],
-    correctAnswer: "Spot A",
+    correctAnswer: "Spot B",
   },
 
   {
@@ -377,7 +377,7 @@ const questionsmat = [
     question: "Which bank of the river is more likely to wear away?",
     image: "/images/mat-images/q48.png",
     options: ["Bank A", "Bank B", "Equal"],
-    correctAnswer: "Bank B",
+    correctAnswer: "Bank b",
   },
 
   {
