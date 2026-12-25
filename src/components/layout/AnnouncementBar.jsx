@@ -10,10 +10,9 @@ import "./AnnouncementBar.css";
 
 const WHATSAPP_NUMBER = "923014709158";
 
-// Offer remains valid through November 20
-// Pakistan time (UTC+5).
+// Valid through 1 January 2027, Pakistan time.
 const OFFER_END = new Date(
-  "2026-11-21T00:00:00+05:00"
+  "2027-01-02T00:00:00+05:00"
 ).getTime();
 
 const AnnouncementBar = () => {
@@ -59,13 +58,12 @@ const AnnouncementBar = () => {
     };
   }, [shouldShow]);
 
-  if (!shouldShow) {
-    return null;
-  }
+  if (!shouldShow) return null;
 
   const whatsappMessage = encodeURIComponent(
-    "Assalam o Alaikum, I want to avail the EXAMITICS limited-time offer: 1 Month Premium Access for all premium mock tests for Rs. 500 /-. Please guide me through payment and activation."
+    "Assalam o Alaikum! I want to avail the EXAMITICS PMA 160 LC New Year Offer. I want 1 Month Premium Subscription for Rs. 1,000 instead of Rs. 1,500. Please guide me through payment and activation."
   );
+
   const whatsappUrl =
     `https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMessage}`;
 
@@ -81,7 +79,7 @@ const AnnouncementBar = () => {
         </span>
 
         <span className="announcement-label offer-label">
-          LIMITED-TIME OFFER
+          PMA 160 LC NEW YEAR OFFER
         </span>
 
         <span className="announcement-message">
@@ -93,7 +91,7 @@ const AnnouncementBar = () => {
         </span>
 
         <strong className="announcement-offer-price">
-          Rs. 500
+          Rs. 1,000
         </strong>
 
         <a
@@ -113,7 +111,7 @@ const AnnouncementBar = () => {
       <div className="announcement-item announcement-highlight">
         <span className="announcement-dot" />
         <strong>
-          ALL MOCK TESTS: PMA LC • PAF • NAVY • AFNS
+          PREPARE FOR PMA LONG COURSE 160
         </strong>
       </div>
 
@@ -121,7 +119,7 @@ const AnnouncementBar = () => {
 
       <div className="announcement-item">
         <strong className="announcement-deadline">
-          OFFER VALID TILL 20 NOVEMBER 2026
+          VALID TILL 1 JANUARY 2027
         </strong>
       </div>
 

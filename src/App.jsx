@@ -123,8 +123,9 @@ function App() {
     <>
       {/* <AuthTest /> */}
       {/* <SecurityToast /> */}
+      <AnnouncementBar />
       <SecurityProtection />
-      {/* <AnnouncementBar /> */}
+      
       <ScrollToTop />
 
       <Routes>
@@ -229,33 +230,33 @@ function App() {
             element={<ISSBPsychBiodata />}
           />
           <Route
-  path="/profile/issb-psych-assessment/:assessmentNumber/instructions"
-  element={<ISSBPsychInstructions />}
-/>
-<Route
-  path="/profile/issb-psych-assessment/:assessmentNumber/wat"
-  element={<ISSBPsychWAT />}
-/>
-<Route
-  path="/profile/issb-psych-assessment/:assessmentNumber/sct"
-  element={<ISSBPsychSCT />}
-/>
-<Route
-  path="/profile/issb-psych-assessment/:assessmentNumber/tat"
-  element={<ISSBPsychTAT />}
-/>
-<Route
-  path="/profile/issb-psych-assessment/:assessmentNumber/srt"
-  element={<ISSBPsychSRT />}
-/>
-<Route
-  path="/profile/issb-psych-assessment/:assessmentNumber/self-description"
-  element={<ISSBPsychSelfDescription />}
-/>
-<Route
-  path="/profile/issb-psych-assessment/:assessmentNumber/opi"
-  element={<ISSBPsychOPI />}
-/>
+            path="/profile/issb-psych-assessment/:assessmentNumber/instructions"
+            element={<ISSBPsychInstructions />}
+          />
+          <Route
+            path="/profile/issb-psych-assessment/:assessmentNumber/wat"
+            element={<ISSBPsychWAT />}
+          />
+          <Route
+            path="/profile/issb-psych-assessment/:assessmentNumber/sct"
+            element={<ISSBPsychSCT />}
+          />
+          <Route
+            path="/profile/issb-psych-assessment/:assessmentNumber/tat"
+            element={<ISSBPsychTAT />}
+          />
+          <Route
+            path="/profile/issb-psych-assessment/:assessmentNumber/srt"
+            element={<ISSBPsychSRT />}
+          />
+          <Route
+            path="/profile/issb-psych-assessment/:assessmentNumber/self-description"
+            element={<ISSBPsychSelfDescription />}
+          />
+          <Route
+            path="/profile/issb-psych-assessment/:assessmentNumber/opi"
+            element={<ISSBPsychOPI />}
+          />
           {/* <Route
       path="/auth-test"
       element={<AuthTestPage />}
@@ -930,10 +931,7 @@ PREMIUM PMA VERBAL MOCK TEST 4
           element={<PmaInitialTestProcedure />}
         />
         {/* PMA LONG COURSE 160 RESOURCE HUB */}
-<Route
-  path="/pma-long-course-160"
-  element={<PMA160Guide />}
-/>
+        <Route path="/pma-long-course-160" element={<PMA160Guide />} />
 
         {/* PAF Initial Test Procedure.jsx */}
         <Route
