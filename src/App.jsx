@@ -1,6 +1,6 @@
 // import React from "react";
 
-import { Routes, Route } from "react-router-dom";
+import { Routes, Route, useLocation } from "react-router-dom";
 
 import Home from "./pages/home";
 import Exams from "./pages/exams";
@@ -116,16 +116,34 @@ import ISSBPsychSRT from "./pages/ISSBPsychSRT";
 import ISSBPsychSelfDescription from "./pages/ISSBPsychSelfDescription";
 import ISSBPsychOPI from "./pages/ISSBPsychOPI";
 
+// function App() {
+//   usePageTracking();
 function App() {
   usePageTracking();
 
+  const location = useLocation();
+
+  const announcementPages = [
+    "/",
+    "/mock",
+    "/mock/pma-lc",
+    "/pma-long-course-160",
+    "/pma-lc-initial-procedure",
+    "/notes",
+    "/premium/plans",
+    "/premium"
+
+  ];
+
+  const showAnnouncement = announcementPages.includes(location.pathname);
   return (
     <>
       {/* <AuthTest /> */}
       {/* <SecurityToast /> */}
-      <AnnouncementBar />
+      {/* <AnnouncementBar /> */}
+      {showAnnouncement && <AnnouncementBar />}
       <SecurityProtection />
-      
+
       <ScrollToTop />
 
       <Routes>
